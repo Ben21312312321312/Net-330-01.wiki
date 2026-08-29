@@ -48,3 +48,6 @@ then type `config-register 0x2102` and hit enter
 then type `end` and hit enter
 
 then type `reload` and hit enter, to restart your console and type yes when prompted
+
+# Sources
+[Cisco Password Recovery](https://community.cisco.com/t5/networking-knowledge-base/password-recovery/ta-p/3123097)
